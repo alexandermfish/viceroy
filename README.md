@@ -11,6 +11,10 @@ Connected focus games can make earning that time an experience worth choosing in
 
 Viceroy works as a buddy system. Buddies can allocate time credits to each other and spend them through the time bank. Connected apps are optional.
 
+## Technical direction
+
+Build the Viceroy backend on Java 25. The backend owns the time-credit ledger, earning rules, and spending grants, and will expose the shared activity API as integrations arrive.
+
 ## Later roadmap
 
 ### Earn credits through connected apps
